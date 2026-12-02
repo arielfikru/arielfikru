@@ -9,7 +9,6 @@ A lot of my side ideas still start with communities I care about, especially ani
 ## Research
 
 - **[ChronoKV](https://github.com/arielfikru/chronokv-research):** position-independent Pre-RoPE KV caching with 4-bit keys / 2-bit values and single-pass cross-page bridging via FlexAttention, benchmarked on Qwen3-1.7B and Llama-3.1-8B.
-- **[LSLC](https://github.com/arielfikru/lslc-research):** in-place overwrite vs. append for editable compressed context in frozen LLMs, with every reported number backed by committed eval logs and exact significance tests ([preprint DOI](https://doi.org/10.5281/zenodo.24473281)).
 - **[IndoBench](https://github.com/arielfikru/indobench):** evaluating open-weight LLMs on Indonesian benchmarks.
 
 ## What I build
